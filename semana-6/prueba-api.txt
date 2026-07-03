@@ -1,0 +1,3 @@
+Al enviar una petición POST a la ruta http://localhost:3000/registro con los datos en formato JSON,
+ el servidor recibe la información y responde con un objeto JSON que confirma que los datos fueron recibidos correctamente. 
+La respuesta incluye el estado, el nombre y el mensaje enviados por el usuario.
